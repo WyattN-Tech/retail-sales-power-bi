@@ -36,7 +36,7 @@ Gross Profit = [Total Revenue] - [Total Cost]
 
 ## Project Files
 - [Power BI Dashboard](Retail_Sales_Dashboard.pbix)
-- [Dashboard Screenshot](dashboard.png)
+- [Dashboard Screenshot](Dashboard.png)
 
 ## About the Data
 This is an introductory portfolio project using synthetic data. The dataset does not represent actual sales from any employer or retailer.
